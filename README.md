@@ -1,4 +1,8 @@
-# UhcCore
+# LayUHC
+
+LayUHC is maintained by LaynerMC and is a renamed fork of UhcCore. The plugin
+ID, data directory, commands, placeholders, and Java API have changed; existing
+UhcCore configurations and integrations are not migrated automatically.
 
 UHC, or Ultra Hardcore, is a classic PvP gamemode in which players or teams
 fight to be the last one standing in survival mode, with natural health
@@ -29,15 +33,15 @@ over 10 years ago, but this plugin adds many new features:
 
 ## Downloads
 
-You can download the plugin from either of these sources:
-- [Spigot plugin page](https://www.spigotmc.org/resources/uhccore.102507/history)
-- [Releases on GitLab](https://gitlab.com/uhccore/uhccore/-/releases)
-- [Permalink to latest release](https://gitlab.com/uhccore/uhccore/-/releases/permalink/latest/downloads/plugin-jar)
-- [Snapshot builds](https://uhccore.zerodind.net/faq/#how-can-i-try-the-latest-improvements-to-uhccore-before-they-are-released)
+The following links are for the original UhcCore project, not LayUHC builds:
+- [Original UhcCore Spigot page](https://www.spigotmc.org/resources/uhccore.102507/history)
+- [Original UhcCore releases on GitLab](https://gitlab.com/uhccore/uhccore/-/releases)
+- [Original UhcCore latest release](https://gitlab.com/uhccore/uhccore/-/releases/permalink/latest/downloads/plugin-jar)
+- [Original UhcCore snapshot builds](https://uhccore.zerodind.net/faq/#how-can-i-try-the-latest-improvements-to-uhccore-before-they-are-released)
 
 ## Setup guide
 
-UhcCore can be run on a Spigot-based Minecraft server such as
+LayUHC can be run on a Spigot-based Minecraft server such as
 [Spigot](https://www.spigotmc.org) or [Paper](https://papermc.io) for
 Minecraft versions 1.8.8 to 1.21.10. Note that the plugin is incompatible with
 world management plugins such as MultiWorld or Multiverse, so you will
@@ -46,45 +50,44 @@ need to run it on a standalone server.
 **Setup steps**
 
 1. Download the plugin to the `plugins/` directory and start the server.
-2. Set the `enable-uhc` option to `true` in `plugins/UhcCore/config.yml` (NOTE: This will erase player data, e.g. inventories).
+2. Set the `enable-uhc` option to `true` in `plugins/LayUHC/config.yml` (NOTE: This will erase player data, e.g. inventories).
 3. Restart the server.
 4. Wait for the world to pre-generate (see console output for progress).
 5. Your players can now join! The game starts when enough players have joined
 (according to the configuration file), or when the `/start` command is issued.
 
 After running the plugin for the first time, configuration files will be
-generated in the `plugins/UhcCore/` directory. Changes can be taken into
+generated in the `plugins/LayUHC/` directory. Changes can be taken into
 effect by restarting the server.
 
-Make sure to read [the FAQ][faq] if you're having trouble, or you can also
-ask for help on [the Discord server][discord].
+The [FAQ][faq] and [Discord][discord] links are for the original UhcCore
+project.
 
 [faq]: https://uhccore.zerodind.net/faq/
 [discord]: https://discord.gg/fDCaKMX
 
 ## Community
 
-If you have any questions about the plugin, want to discuss features
-or bugs, or just chat with the community, feel free to join
-[the UhcCore Discord server][discord]!
+For current LayUHC issues, use the GitHub issue tracker. The Discord link
+below is for the original UhcCore community.
 
 ## Submitting feature requests and bug reports
 
 If you have an idea for a new feature, or found a bug that needs to be
-fixed, you can [create an issue][issue-tracker] at the GitLab repository.
+fixed, you can [create an issue][issue-tracker] in this GitHub repository.
 Please be as descriptive as possible and include all relevant information,
 such as error messages and/or server logs when submitting a bug report.
 You are also welcome to discuss the matter on
 [the Discord server][discord], in the `#bugs` or `#suggestions` channel.
 
-[issue-tracker]: https://gitlab.com/uhccore/uhccore/-/issues
+[issue-tracker]: https://github.com/LaynerMC/LayUHC/issues
 
 ## Documentation and API
 
-Please see the FAQ for more details:
+Please see the original UhcCore FAQ for more details:
 
 - ["Where can I read more about configuration, commands etc? Is there a wiki?"][faq-wiki]
-- ["Does UhcCore have an addon API?"][faq-api]
+- ["Does LayUHC have an addon API?"][faq-api]
 - ["Can I add my own custom scenarios?"][faq-scenarios]
 
 [faq-wiki]: https://uhccore.zerodind.net/faq/#where-can-i-read-more-about-configuration-commands-etc-is-there-a-wiki
@@ -93,13 +96,10 @@ Please see the FAQ for more details:
 
 ## Contributing
 
-Contributions are highly appreciated and can be sent as merge requests to
-[the GitLab repository][gitlab-repo]! See [CONTRIBUTING.md][contributing-md]
-and [the FAQ][faq-contrib] more for more details.
+Contributions are welcome via pull requests to this GitHub repository. See
+[CONTRIBUTING.md][contributing-md] for details.
 
-[gitlab-repo]: https://gitlab.com/uhccore/uhccore
-[contributing-md]: https://gitlab.com/uhccore/uhccore/-/blob/main/CONTRIBUTING.md
-[faq-contrib]: https://uhccore.zerodind.net/faq/#i-want-to-help-contribute-code-to-this-project-where-do-i-start
+[contributing-md]: CONTRIBUTING.md
 
 ## Building the plugin from source code
 
@@ -129,7 +129,7 @@ is located in the `build/libs/` directory.
 
 ## Acknowledgments
 
-Special thanks to Mezy and val59000mc, the original authors, who maintained
+LayUHC is maintained by LaynerMC. Special thanks to Mezy and val59000mc, the original authors, who maintained
 the plugin prior to version `1.20.0`. See below for historical reference:
 
 - [Mezy's plugin page](https://www.spigotmc.org/resources/uhccore-automated-uhc-for-minecraft-1-8-8-1-16.47572/)

@@ -1,6 +1,6 @@
 # Set to true in order to enable the UHC gamemode.
 # NOTE! This will erase player data and teleport your players to the lobby
-# when the plugin starts. UhcCore should therefore be installed to a new
+# when the plugin starts. LayUHC should therefore be installed to a new
 # server, not to an existing server where you have important player data.
 enable-uhc: false
 
@@ -24,7 +24,7 @@ use-team-colors: true
 # change the color of their team (if use-team-colors is set to true).
 enable-team-color-menu: true
 
-# If false, UhcCore will not change the display names of players.
+# If false, LayUHC will not change the display names of players.
 # The display name shows in chat and in messages of other plugins that use the display name.
 change-display-names: true
 
@@ -248,7 +248,7 @@ fast-mode:
 
   underground-nether:
     # Set it to true to allow pasting a nether schematic file in the overworld.
-    # The file should be named nether.schematic and be located in the plugins/UhcCore folder
+    # The file should be named nether.schematic and be located in the plugins/LayUHC folder
     # If enabled, it will be pasted at random places in the world
     enable: false
 
@@ -263,7 +263,7 @@ fast-mode:
 
   # Configure customizable block loots
   # The name of the sub-category should be an existing block material
-  # To view the correct item item data you can use '/iteminfo' in game (Permission: 'uhc-core.commands.iteminfo')
+  # To view the correct item item data you can use '/iteminfo' in game (Permission: 'layuhc.commands.iteminfo')
   # You can set 'loot' and 'add-xp' to drop an item or some xp
   # Please respect the json-item syntax! (You can use the '/iteminfo [min] [max]' command to generate this syntax.)
   # If you do not want to have special loots, just leave the config node empty like that block-loot: {}
@@ -353,7 +353,7 @@ fast-mode:
 
     # Configure the blocks to be generated
     # The names should be existing material names
-    # To view the correct item item data you can use '/iteminfo' in game (Permission: 'uhc-core.commands.iteminfo')
+    # To view the correct item item data you can use '/iteminfo' in game (Permission: 'layuhc.commands.iteminfo')
     veins:
 
       COAL_ORE:
@@ -506,10 +506,10 @@ deathmatch:
     # Time in seconds before force ending after last kill.
     delay: 120
 
-  # To end with a deathmatch arena, you must have WorldEdit installed and your arena.schematic file inside plugins/UhcCore
+  # To end with a deathmatch arena, you must have WorldEdit installed and your arena.schematic file inside plugins/LayUHC
   arena-deathmatch:
     # Choose a rare block type that will create team teleport spots in the deathmatch arena
-    # To view the correct item item data you can use '/iteminfo' in game (Permission: 'uhc-core.commands.iteminfo')
+    # To view the correct item item data you can use '/iteminfo' in game (Permission: 'layuhc.commands.iteminfo')
     teleport-spots-block: BEDROCK
     # The arena.schematic is pasted at x=10000 z=10000, you can choose here the y coordinate
     paste-at-y: 100
@@ -631,7 +631,7 @@ debug: false
 # When set to false, victory conditions won't be checked, meaning the game never ends automatically.
 enable-victory: true
 
-# Specifies the logging level to use for the UhcCore plugin.
+# Specifies the logging level to use for the LayUHC plugin.
 # There is usually no need to change this setting, unless you need
 # verbose logs for debugging purposes. For available values, see:
 # https://docs.oracle.com/javase/8/docs/api/java/util/logging/Level.html

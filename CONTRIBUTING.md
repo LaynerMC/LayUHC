@@ -1,30 +1,29 @@
-# Contributing to UhcCore
+# Contributing to LayUHC
 
 Thank you for your interest in contributing to this plugin!
-If you have any questions, don't hestitate to ask in the `#dev` channel
-on [the Discord server][discord-invite].
+For questions, please open an issue in this repository. The Discord link is
+for the original UhcCore community.
 
 [discord-invite]: https://discord.gg/fDCaKMX
 
 ## Submitting feature requests and bug reports
 
 If you have an idea for a new feature, or found a bug that needs to be
-fixed, you can [create an issue][issue-tracker] at the GitLab repository.
+fixed, you can [create an issue][issue-tracker] in this GitHub repository.
 Please be as descriptive as possible and include all relevant information,
 such as error messages and/or server logs when submitting a bug report.
 You are also welcome to discuss the matter on
 [the Discord server][discord-invite], in the `#bugs` or `#suggestions` channel.
 
-[issue-tracker]: https://gitlab.com/uhccore/uhccore/-/issues
+[issue-tracker]: https://github.com/LaynerMC/LayUHC/issues
 
 ## Contributing features and bug fixes
 
-Before you start coding, consider discussing the matter on the Discord server,
-or submitting a feature request or bug report (see above) describing what
-you want to contribute. You may receive tips about where to start or how to
-structure your code, which increases the likelihood of your contribution being
-accepted. For simple contributions, like fixing a typo or editing a few lines,
-you can skip this step.
+Before you start coding, consider opening an issue describing what you want to
+contribute. You may receive tips about where to start or how to structure your
+code, which increases the likelihood of your contribution being accepted. For
+simple contributions, like fixing a typo or editing a few lines, you can skip
+this step.
 
 ### Required software
 
@@ -43,23 +42,11 @@ you can skip this step.
 3. Wait for the projects to be imported, and then start coding!
 4. When you think you are done, make sure to [test your changes][testing].
 5. Commit and push your changes **on a new Git branch** in your forked repository.
-6. [Create a merge request][merging] for your contribution.
+6. [Create a pull request][pull-requests] for your contribution.
 
-*Note 1: A GitLab "merge request" is analogous to a GitHub "pull request".*
-
-*Note 2: Please avoid creating a merge request from your main branch.
-Instead, create a new branch for the merge request, based on your main branch.*
-
-Another recommendation is to [disable GitLab CI/CD][disable-cicd] in your forked repository.
-CI/CD is used in the main UhcCore repository to automate releases and deployments,
-but is not needed in your fork. If you leave it enabled, you might see a few errors
-stating that the CI/CD pipelines can't run on your merge requests, unless you have
-gained access to GitLab's shared runners by verifying with your credit card.
-
-[forking]: https://docs.gitlab.com/ee/user/project/repository/forking_workflow.html
+[forking]: https://docs.github.com/en/get-started/quickstart/fork-a-repo
 [testing]: #testing-your-changes
-[merging]: https://docs.gitlab.com/ee/user/project/repository/forking_workflow.html#merging-upstream
-[disable-cicd]: https://docs.gitlab.com/ee/ci/enable_or_disable_ci.html
+[pull-requests]: https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork
 
 ### Testing your changes
 

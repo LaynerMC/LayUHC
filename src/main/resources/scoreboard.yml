@@ -32,11 +32,11 @@
 #  %teamColor% = The color of the team on tab. (Only a color so you need to put text behind it inorder for it to show.)
 
 # All the above placeholders can also be used externally if PlaceholderAPI is installed,
-# by adding the "uhccore_" prefix. For example, %uhccore_deathmatch% instead of %deathmatch%.
+# by adding the "layuhc_" prefix. For example, %layuhc_deathmatch% instead of %deathmatch%.
 # If PlaceholderAPI is installed, you can also use other PlaceholderAPI placeholders in the scoreboard below.
 
 # Title of the scoreboard
-title: '&6&lUhcCore'
+title: '&6&lLayUHC'
 
 # Scoreboard while waiting...
 waiting:

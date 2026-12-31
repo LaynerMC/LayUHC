@@ -1,25 +1,30 @@
 ---
-description: Frequently Asked Questions about UhcCore
+description: Frequently Asked Questions about LayUHC
 hide:
   - navigation
 ---
 
 # Frequently Asked Questions (FAQ)
 
+LayUHC is maintained by LaynerMC. This FAQ is carried over from the original
+UhcCore project; external links, Maven examples, release plans, and personal
+attributions may describe that upstream project rather than LayUHC. The
+rebrand is incompatible: old plugin data and integrations are not migrated.
+
 [q1]: #why-cant-i-join-my-server
 [q2]: #why-does-my-server-crashfreeze-while-generating-the-world
-[q3]: #how-and-where-does-uhccore-loadstore-worlds
+[q3]: #how-and-where-does-layuhc-loadstore-worlds
 [q4]: #where-can-i-find-the-default-configuration-values-how-do-i-reset-to-default
 [q5]: #is-this-plugin-free-will-it-stay-that-way
 [q6]: #i-want-to-help-contribute-code-to-this-project-where-do-i-start
 [q7]: #when-will-the-next-update-be-released-what-features-will-it-have
-[q8]: #does-uhccore-have-an-addon-api
+[q8]: #does-layuhc-have-an-addon-api
 
 [discord]: https://discord.gg/fDCaKMX
 
 ## Why can't I join my server?
 
-Probably because the world is still being generated. By default, UhcCore
+Probably because the world is still being generated. By default, LayUHC
 will pre-generate all chunks within the world border, which can take a while
 depending on the border size and your server performance. Pre-generating
 the world will greatly reduce the amount of lag while playing the game.
@@ -30,64 +35,64 @@ console, to get an idea of when it will be done.
 ??? example "Example: progress output in the server console"
 
     ```
-    [16:28:48] [Server thread/INFO]: [UhcCore] Creating new world : 0e89517f-0988-47bf-82d6-4b3bb0ca36fd
+    [16:28:48] [Server thread/INFO]: [LayUHC] Creating new world : 0e89517f-0988-47bf-82d6-4b3bb0ca36fd
     [16:28:55] [Server thread/INFO]: Preparing start region for dimension minecraft:0e89517f-0988-47bf-82d6-4b3bb0ca36fd
     [16:28:55] [Worker-Main-2/INFO]: Preparing spawn area: 0%
     [16:28:55] [Worker-Main-1/INFO]: Preparing spawn area: 0%
     [16:28:56] [Server thread/INFO]: Time elapsed: 722 ms
-    [16:28:56] [Server thread/INFO]: [UhcCore] Creating new world : aa71a464-7d4b-4a86-8779-f1c6fce88289
+    [16:28:56] [Server thread/INFO]: [LayUHC] Creating new world : aa71a464-7d4b-4a86-8779-f1c6fce88289
     [16:28:59] [Server thread/INFO]: Preparing start region for dimension minecraft:aa71a464-7d4b-4a86-8779-f1c6fce88289
     [16:28:59] [Worker-Main-1/INFO]: Preparing spawn area: 0%
     [16:29:00] [Server thread/INFO]: Time elapsed: 1086 ms
-    [16:29:00] [Server thread/INFO]: [UhcCore] Generating environment NORMAL
-    [16:29:00] [Server thread/INFO]: [UhcCore] Loading a total 4225.0 chunks, up to chunk ( 32 , 32 )
-    [16:29:00] [Server thread/INFO]: [UhcCore] Resting 20 ticks every 200 chunks
-    [16:29:00] [Server thread/INFO]: [UhcCore] Loading map NORMAL 0.0%
+    [16:29:00] [Server thread/INFO]: [LayUHC] Generating environment NORMAL
+    [16:29:00] [Server thread/INFO]: [LayUHC] Loading a total 4225.0 chunks, up to chunk ( 32 , 32 )
+    [16:29:00] [Server thread/INFO]: [LayUHC] Resting 20 ticks every 200 chunks
+    [16:29:00] [Server thread/INFO]: [LayUHC] Loading map NORMAL 0.0%
     [16:29:00] [Server thread/INFO]: Done (38.684s)! For help, type "help"
     [16:29:00] [Server thread/INFO]: Timings Reset
-    [16:31:37] [Craft Scheduler Thread - 4 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 4.7% - 200/4225 chunks loaded
-    [16:32:00] [Craft Scheduler Thread - 5 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 9.4% - 400/4225 chunks loaded
-    [16:32:19] [Craft Scheduler Thread - 6 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 14.2% - 600/4225 chunks loaded
-    [16:32:36] [Craft Scheduler Thread - 7 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 18.9% - 800/4225 chunks loaded
-    [16:32:51] [Craft Scheduler Thread - 8 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 23.6% - 1000/4225 chunks loaded
-    [16:33:04] [Craft Scheduler Thread - 9 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 28.4% - 1200/4225 chunks loaded
-    [16:33:16] [Craft Scheduler Thread - 10 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 33.1% - 1400/4225 chunks loaded
-    [16:33:30] [Craft Scheduler Thread - 11 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 37.8% - 1600/4225 chunks loaded
-    [16:33:41] [Craft Scheduler Thread - 12 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 42.6% - 1800/4225 chunks loaded
-    [16:33:55] [Craft Scheduler Thread - 13 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 47.3% - 2000/4225 chunks loaded
-    [16:34:09] [Craft Scheduler Thread - 14 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 52.0% - 2200/4225 chunks loaded
-    [16:34:20] [Craft Scheduler Thread - 15 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 56.8% - 2400/4225 chunks loaded
-    [16:34:31] [Craft Scheduler Thread - 16 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 61.5% - 2600/4225 chunks loaded
-    [16:34:45] [Craft Scheduler Thread - 17 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 66.2% - 2800/4225 chunks loaded
-    [16:35:00] [Craft Scheduler Thread - 18 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 71.0% - 3000/4225 chunks loaded
-    [16:35:18] [Craft Scheduler Thread - 19 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 75.7% - 3200/4225 chunks loaded
-    [16:35:35] [Craft Scheduler Thread - 20 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 80.4% - 3400/4225 chunks loaded
-    [16:35:51] [Craft Scheduler Thread - 21 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 85.2% - 3600/4225 chunks loaded
-    [16:36:08] [Craft Scheduler Thread - 22 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 89.9% - 3800/4225 chunks loaded
-    [16:36:29] [Craft Scheduler Thread - 23 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 94.6% - 4000/4225 chunks loaded
-    [16:36:48] [Craft Scheduler Thread - 24 - UhcCore/INFO]: [UhcCore] Loading map NORMAL 99.4% - 4200/4225 chunks loaded
-    [16:36:50] [Server thread/INFO]: [UhcCore] Environment NORMAL 100% loaded
-    [16:36:50] [Server thread/INFO]: [UhcCore] Generating environment NETHER
-    [16:36:50] [Server thread/INFO]: [UhcCore] Loading a total 1225.0 chunks, up to chunk ( 17 , 17 )
-    [16:36:50] [Server thread/INFO]: [UhcCore] Resting 20 ticks every 200 chunks
-    [16:36:50] [Server thread/INFO]: [UhcCore] Loading map NETHER 0.0%
-    [16:36:58] [Craft Scheduler Thread - 26 - UhcCore/INFO]: [UhcCore] Loading map NETHER 16.3% - 200/1225 chunks loaded
-    [16:37:01] [Craft Scheduler Thread - 27 - UhcCore/INFO]: [UhcCore] Loading map NETHER 32.6% - 400/1225 chunks loaded
-    [16:37:04] [Craft Scheduler Thread - 27 - UhcCore/INFO]: [UhcCore] Loading map NETHER 48.9% - 600/1225 chunks loaded
-    [16:37:06] [Craft Scheduler Thread - 27 - UhcCore/INFO]: [UhcCore] Loading map NETHER 65.3% - 800/1225 chunks loaded
-    [16:37:09] [Craft Scheduler Thread - 27 - UhcCore/INFO]: [UhcCore] Loading map NETHER 81.6% - 1000/1225 chunks loaded
-    [16:37:15] [Craft Scheduler Thread - 27 - UhcCore/INFO]: [UhcCore] Loading map NETHER 97.9% - 1200/1225 chunks loaded
-    [16:37:16] [Server thread/INFO]: [UhcCore] Environment NETHER 100% loaded
+    [16:31:37] [Craft Scheduler Thread - 4 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 4.7% - 200/4225 chunks loaded
+    [16:32:00] [Craft Scheduler Thread - 5 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 9.4% - 400/4225 chunks loaded
+    [16:32:19] [Craft Scheduler Thread - 6 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 14.2% - 600/4225 chunks loaded
+    [16:32:36] [Craft Scheduler Thread - 7 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 18.9% - 800/4225 chunks loaded
+    [16:32:51] [Craft Scheduler Thread - 8 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 23.6% - 1000/4225 chunks loaded
+    [16:33:04] [Craft Scheduler Thread - 9 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 28.4% - 1200/4225 chunks loaded
+    [16:33:16] [Craft Scheduler Thread - 10 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 33.1% - 1400/4225 chunks loaded
+    [16:33:30] [Craft Scheduler Thread - 11 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 37.8% - 1600/4225 chunks loaded
+    [16:33:41] [Craft Scheduler Thread - 12 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 42.6% - 1800/4225 chunks loaded
+    [16:33:55] [Craft Scheduler Thread - 13 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 47.3% - 2000/4225 chunks loaded
+    [16:34:09] [Craft Scheduler Thread - 14 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 52.0% - 2200/4225 chunks loaded
+    [16:34:20] [Craft Scheduler Thread - 15 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 56.8% - 2400/4225 chunks loaded
+    [16:34:31] [Craft Scheduler Thread - 16 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 61.5% - 2600/4225 chunks loaded
+    [16:34:45] [Craft Scheduler Thread - 17 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 66.2% - 2800/4225 chunks loaded
+    [16:35:00] [Craft Scheduler Thread - 18 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 71.0% - 3000/4225 chunks loaded
+    [16:35:18] [Craft Scheduler Thread - 19 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 75.7% - 3200/4225 chunks loaded
+    [16:35:35] [Craft Scheduler Thread - 20 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 80.4% - 3400/4225 chunks loaded
+    [16:35:51] [Craft Scheduler Thread - 21 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 85.2% - 3600/4225 chunks loaded
+    [16:36:08] [Craft Scheduler Thread - 22 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 89.9% - 3800/4225 chunks loaded
+    [16:36:29] [Craft Scheduler Thread - 23 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 94.6% - 4000/4225 chunks loaded
+    [16:36:48] [Craft Scheduler Thread - 24 - LayUHC/INFO]: [LayUHC] Loading map NORMAL 99.4% - 4200/4225 chunks loaded
+    [16:36:50] [Server thread/INFO]: [LayUHC] Environment NORMAL 100% loaded
+    [16:36:50] [Server thread/INFO]: [LayUHC] Generating environment NETHER
+    [16:36:50] [Server thread/INFO]: [LayUHC] Loading a total 1225.0 chunks, up to chunk ( 17 , 17 )
+    [16:36:50] [Server thread/INFO]: [LayUHC] Resting 20 ticks every 200 chunks
+    [16:36:50] [Server thread/INFO]: [LayUHC] Loading map NETHER 0.0%
+    [16:36:58] [Craft Scheduler Thread - 26 - LayUHC/INFO]: [LayUHC] Loading map NETHER 16.3% - 200/1225 chunks loaded
+    [16:37:01] [Craft Scheduler Thread - 27 - LayUHC/INFO]: [LayUHC] Loading map NETHER 32.6% - 400/1225 chunks loaded
+    [16:37:04] [Craft Scheduler Thread - 27 - LayUHC/INFO]: [LayUHC] Loading map NETHER 48.9% - 600/1225 chunks loaded
+    [16:37:06] [Craft Scheduler Thread - 27 - LayUHC/INFO]: [LayUHC] Loading map NETHER 65.3% - 800/1225 chunks loaded
+    [16:37:09] [Craft Scheduler Thread - 27 - LayUHC/INFO]: [LayUHC] Loading map NETHER 81.6% - 1000/1225 chunks loaded
+    [16:37:15] [Craft Scheduler Thread - 27 - LayUHC/INFO]: [LayUHC] Loading map NETHER 97.9% - 1200/1225 chunks loaded
+    [16:37:16] [Server thread/INFO]: [LayUHC] Environment NETHER 100% loaded
     [16:37:16] [Server thread/WARN]: A manual (plugin-induced) save has been detected while server is configured to auto-save. This may affect performance.
-    [16:37:18] [Server thread/INFO]: [UhcCore] No WorldEdit/schematic installed so ending with deathmatch at 0 0
-    [16:37:18] [Server thread/INFO]: [UhcCore] Players are now allowed to join
+    [16:37:18] [Server thread/INFO]: [LayUHC] No WorldEdit/schematic installed so ending with deathmatch at 0 0
+    [16:37:18] [Server thread/INFO]: [LayUHC] Players are now allowed to join
     ```
 
 ## Why does my server crash/freeze while generating the world?
 
-The chunk pre-generator used by UhcCore does not play well with some
+The chunk pre-generator used by LayUHC does not play well with some
 older versions of Minecraft (in particular, `1.12.2`). If you are running
-UhcCore on such a version, or if your server doesn't have enough performance,
+LayUHC on such a version, or if your server doesn't have enough performance,
 the server might crash or freeze during pre-generation. Here are a few tips
 on how you can solve this problem:
 
@@ -124,9 +129,9 @@ a few examples included in [the default configuration files][q4], to help you
 get started (those examples can also be removed if you prefer).
 
 When entering the value for an item in the kit or crafting recipe, you'll
-need to use a custom JSON format that UhcCore uses for items. This format is
+need to use a custom JSON format that LayUHC uses for items. This format is
 not documented and is generally not meant to be edited directly. Instead, you
-can use the `/iteminfo` command (provided by UhcCore) to get a correctly
+can use the `/iteminfo` command (provided by LayUHC) to get a correctly
 formatted JSON string to paste into your configuration file. The `/iteminfo`
 command will include all information about the item stack in your hand,
 such as item type, amount, display name, lore, enchantments etc.
@@ -150,7 +155,7 @@ such as item type, amount, display name, lore, enchantments etc.
 ## Why is my config/kit/craft not working or missing?
 
 The most likely reason is that you have a syntax error in your YAML file,
-which means that UhcCore can't read the configuration properly. To resolve
+which means that LayUHC can't read the configuration properly. To resolve
 the issue, try the following steps:
 
 1. Make sure you have saved the config file and restarted your server.
@@ -168,12 +173,12 @@ and any other relevant details about what went wrong.
 
 ## Can I add this plugin to my existing server? Does it have multi-world support?
 
-While there's nothing stopping you from adding the UhcCore plugin to an existing
+While there's nothing stopping you from adding the LayUHC plugin to an existing
 server, keep in mind that the plugin has its own world management system,
 and may delete player data from your default world. See
-["How and where does UhcCore load/store worlds?"][q3] for more details.
+["How and where does LayUHC load/store worlds?"][q3] for more details.
 
-UhcCore does not support multi-world plugins such as MultiWorld or Multiverse,
+LayUHC does not support multi-world plugins such as MultiWorld or Multiverse,
 because it uses its own world management system, and may need to modify global
 settings that would affect all worlds on the server.
 
@@ -192,7 +197,7 @@ settings that would affect all worlds on the server.
     You may also be interested in the `bungee-support` section in the
     config.yml file. As the name implies, those settings only work when using
     a BungeeCord (or Waterfall) proxy, but Velocity support could be added in
-    a future UhcCore update.
+    a future LayUHC update.
 
 [velocity]: https://velocitypowered.com
 [waterfall]: https://github.com/PaperMC/Waterfall
@@ -200,8 +205,8 @@ settings that would affect all worlds on the server.
 
 ## How do I add a custom lobby, deathmatch arena or underground nether?
 
-UhcCore has support for loading custom [WorldEdit][worldedit] schematics
-for these purposes. The schematics should be located in the `plugins/UhcCore/`
+LayUHC has support for loading custom [WorldEdit][worldedit] schematics
+for these purposes. The schematics should be located in the `plugins/LayUHC/`
 directory, and the filename should be `X.schem` or `X.schematic`, where `X`
 is the name of the schematic (see below).
 
@@ -214,7 +219,7 @@ is the name of the schematic (see below).
 !!! note
 
     Note that in order to use this feature, you must have WorldEdit installed
-    on your UhcCore server. You can use WorldEdit on any server to create the
+    on your LayUHC server. You can use WorldEdit on any server to create the
     schematic file, and then rename and copy the file to the right location.
     A usage guide for schematics [can be found here][schematic-docs], but you
     can also search the internet for more in-depth tutorials and video guides.
@@ -222,14 +227,14 @@ is the name of the schematic (see below).
 [worldedit]: https://enginehub.org/worldedit/
 [schematic-docs]: https://worldedit.enginehub.org/en/latest/usage/clipboard/#loading-and-saving
 
-## How and where does UhcCore load/store worlds?
+## How and where does LayUHC load/store worlds?
 
-Each time the server is started, UhcCore will create a world to play the
+Each time the server is started, LayUHC will create a world to play the
 game in. By default, a random world is generated, but you can also use the
 `pick-random-seed-from-list` or `pick-random-world-from-list` options in
 config.yml to use a specific seed or custom map instead.
 
-Regardless, UhcCore will create a new world with a random name for the
+Regardless, LayUHC will create a new world with a random name for the
 overworld, nether and end dimensions (if `enable-nether` and `enable-the-end`
 respectively are set to `true` in config.yml). These random world names can be
 found in the storage.yml file after the worlds have been created
@@ -244,14 +249,14 @@ found in the storage.yml file after the worlds have been created
       the_end: 0e1361ca-9776-4730-a111-21e87302429d
     ```
 
-Before creating the new world, UhcCore will also look in the storage.yml
+Before creating the new world, LayUHC will also look in the storage.yml
 file to see what the previous worlds were called, and then try to delete
-those worlds automatically. The UhcCore worlds are stored in the same directory
+those worlds automatically. The LayUHC worlds are stored in the same directory
 as your other worlds, the location of which can be configured in Spigot/Paper.
 
 !!! note
 
-    One of the main takeaways from the above is that UhcCore ***does not use
+    One of the main takeaways from the above is that LayUHC ***does not use
     the default worlds***, specified using `level-name` in server.properties,
     excepting a few circumstances:
 
@@ -266,16 +271,16 @@ Please have a look at the `world-seeds` and `world-list` sections in your
 config.yml file. By default, both of these features are disabled in the config,
 but if you do enable them, make sure you *don't* enable both at the same time.
 
-UhcCore can pick a random seed or map from the configured list, but you can
+LayUHC can pick a random seed or map from the configured list, but you can
 also choose to create a list with a single option, to always use the same one.
 
 !!! note
 
-    Note that if you use the `world-list` settings, UhcCore ***does not***
+    Note that if you use the `world-list` settings, LayUHC ***does not***
     actually load the world you list in the configuration. When the server
-    starts, UhcCore will create ***a copy*** of the listed world (think of it
+    starts, LayUHC will create ***a copy*** of the listed world (think of it
     as a template), and then load ***the copy*** as described in
-    ["How and where does UhcCore load/store worlds?"][q3]. This means that
+    ["How and where does LayUHC load/store worlds?"][q3]. This means that
     you will need to load the world in singleplayer or on a different server
     if you want to make changes to the map.
 
@@ -284,7 +289,7 @@ also choose to create a list with a single option, to always use the same one.
 
 ## How can I configure the server to restart after each game?
 
-When the game ends, UhcCore will issue the `/restart` command, or if that
+When the game ends, LayUHC will issue the `/restart` command, or if that
 fails, the `/stop` command. The restart command is [documented here][restart],
 but you can also search the internet for more in-depth guides.
 
@@ -305,7 +310,7 @@ usually quite large and contain a lot of text, you usually can't send them
 to us directly in [the Discord server][discord]. There are a few alternatives:
 
 - Upload the file automatically using the `/upload log` or `/upload config`
-commands provided by UhcCore. The files are then uploaded to
+commands provided by LayUHC. The files are then uploaded to
 <https://paste.md-5.net> and a message is sent to you in the chat with a link
 to the file. This link can then be shared with a helper on Discord,
 so they can see the file.
@@ -313,7 +318,7 @@ so they can see the file.
 - You can also upload the files manually yourself, to <https://paste.md-5.net>
 or an alternative like <https://paste.gg>, <https://pastebin.com> or
 <https://gist.github.com>. The server log file is located at `logs/latest.log`,
-and the main config file is located at `plugins/UhcCore/config.yml`.
+and the main config file is located at `plugins/LayUHC/config.yml`.
 
 - You can also send the log files as a private message to an `@Helper` on
 the Discord server, but we highly recommend one of the alternatives described
@@ -322,13 +327,13 @@ help from one person, whereas anyone can help you if you send a paste link.
 
 ## Where can I find the default configuration values? How do I reset to default?
 
-The default configuration values for most files in the `plugins/UhcCore`
+The default configuration values for most files in the `plugins/LayUHC`
 directory [can be found here][configs]. Just make sure to change the version
-string in the URL so that it matches the version of UhcCore you have installed.
+string in the URL so that it matches the version of LayUHC you have installed.
 
 In order to reset all of the settings in a configuration file to their default
 values, just delete the file (or move/rename it, to keep a backup). When the
-server is started, UhcCore will generate a new config file with the default
+server is started, LayUHC will generate a new config file with the default
 values.
 
 [configs]: https://gitlab.com/uhccore/uhccore/-/tree/1.20.15/src/main/resources
@@ -343,8 +348,8 @@ helps you, but keep in mind that it is slightly outdated and far from complete.
 As an alternative while the new wiki is being created, you can find information
 about all configuration options as comments in the respective files (see
 ["Where can I find the default configuration values? How do I reset to default?"][q4]).
-You can also find information about the UhcCore commands by running
-`/help uhccore`, `/help uhccore 2` for the next help page and so on.
+You can also find information about the LayUHC commands by running
+`/help layuhc`, `/help layuhc 2` for the next help page and so on.
 In order to view more details about a specific command, use `/help <command>`.
 
 If there's something you can't find information about using the above methods,
@@ -353,23 +358,26 @@ source code, if that's your thing.
 
 [old-wiki]: https://github.com/Mezy/UhcCore/wiki/
 
-## Does UhcCore have an addon API?
+## Does LayUHC have an addon API?
 
-There is currently not a proper API for UhcCore, but stay tuned, because this
-is planned for a future UhcCore release! As of yet, there is no ETA (see also:
+There is currently not a proper API for LayUHC, but stay tuned, because this
+is planned for a future LayUHC release! As of yet, there is no ETA (see also:
 ["When will the next update be released? What features will it have?"][q7]),
 but I would estimate it to be at least a few months away, because it takes time
 to design a *good* and easy-to-use API. There are also a number of old systems
-in UhcCore that will need to be rewritten to better support such an API.
+in LayUHC that will need to be rewritten to better support such an API.
 
 Either way, if you're *really* eager to make an addon, and you are already
 familiar with Java programming and plugin development, you *can* technically
-use the UhcCore plugin JAR as a dependency and pretend that it's an API.
+use the LayUHC plugin JAR as a dependency and pretend that it's an API.
 This has been done in the past, since the previous plugin maintainer used
 to refer to the plugin JAR as an API. Below are Gradle/Maven dependency
 snippets in case you're interested:
 
-!!! example "Snippet: UhcCore repository"
+The following dependency snippets document the original UhcCore artifact and
+are not coordinates for LayUHC.
+
+!!! example "Snippet: Original UhcCore repository"
 
     === "Gradle (Groovy DSL)"
 
@@ -404,7 +412,7 @@ snippets in case you're interested:
         </repository>
         ```
 
-!!! example "Snippet: UhcCore plugin JAR dependency"
+!!! example "Snippet: Original UhcCore plugin JAR dependency"
 
     === "Gradle (Groovy DSL)"
 
@@ -446,20 +454,20 @@ snippets in case you're interested:
 
 ## Can I add my own custom scenarios?
 
-You will be able to in the future, once UhcCore has an API. Technically you
+You will be able to in the future, once LayUHC has an API. Technically you
 can already create an addon with scenarios by compiling against the plugin JAR,
 but this is not recommended unless you know what you're getting into. See
-["Does UhcCore have an addon API?"][q8] for more details.
+["Does LayUHC have an addon API?"][q8] for more details.
 
 Another way of adding your own scenario would be to edit the source code of
 the plugin, which might be easier until there is an API, since you don't have
 to deal with dependencies. If you do this, please consider making a contribution
 to add your scenario to the plugin, which means that everyone can enjoy it
-once the next UhcCore update is released. See
+once the next LayUHC update is released. See
 ["I want to help contribute code to this project, where do I start?"][q6]
 for more details on how to contribute your code.
 
-## Who is the main developer/maintainer/owner of this plugin?
+## Who maintained the original UhcCore project?
 
 That would be me! I am a computer science student who loves programming and
 Minecraft, and have been using UhcCore on my private server for a while.
@@ -527,15 +535,15 @@ sure to select the right tag matching the version you want to compare from.
 [changelog]: https://gitlab.com/uhccore/uhccore/-/blob/main/CHANGELOG.md
 [compare]: https://gitlab.com/uhccore/uhccore/-/compare?from=1.20.15&to=main
 
-## How can I try the latest improvements to UhcCore before they are released?
+## How can I try the latest improvements to LayUHC before they are released?
 
-The easiest way to try the latest UhcCore improvements (if they have not yet
+The easiest way to try the latest LayUHC improvements (if they have not yet
 made it into a release) is to download a snapshot build. Snapshot builds are
 built from specific Git commits, and are, as the name implies, a snapshot of
-the UhcCore release that is currently being developed. Some features may not
+the LayUHC release that is currently being developed. Some features may not
 be finalized yet, and could change again before the final release.
 
-[Here is a link to the latest UhcCore snapshot build.][latest-snapshot]
+[Here is a link to the latest LayUHC snapshot build.][latest-snapshot]
 Simply download the plugin JAR file (not the `javadoc` or `sources` JAR), and
 then install it on your server. Please report any problems you find with the
 snapshot build, via [GitLab][issues] or [Discord][discord].
@@ -547,7 +555,7 @@ find the snapshot build.
 
 Apart from the latest snapshot build, old snapshot builds are only kept for a
 maximum of 10 days. If you would like to try an older snapshot version of
-UhcCore, you can check out the relevant commit using Git, and build the plugin
+LayUHC, you can check out the relevant commit using Git, and build the plugin
 from the source code, using the instructions in the project README file.
 
 [latest-snapshot]: https://gitlab.com/uhccore/uhccore/-/jobs/artifacts/main/browse/build/libs?job=build
@@ -561,7 +569,7 @@ but it doesn't go into all the details and is probably not as beginner-friendly
 as it should be. Until I've had time to improve that piece of documentation,
 I would highly encourage you to join [the Discord server][discord] and ask in
 the `#dev` channel if you have any questions. You can also use this channel
-to ask questions about and discuss the UhcCore source code.
+to ask questions about and discuss the LayUHC source code.
 
 [readme]: https://gitlab.com/uhccore/uhccore/-/blob/main/README.md
 [contributing]: https://gitlab.com/uhccore/uhccore/-/blob/main/CONTRIBUTING.md

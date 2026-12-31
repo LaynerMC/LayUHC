@@ -6,7 +6,7 @@ plugins {
 	id "net.kyori.indra.git" version "3.2.0"
 }
 
-group = "net.zerodind"
+group = "com.laynermc"
 version = "1.20.16-SNAPSHOT"
 
 repositories {
@@ -27,8 +27,8 @@ repositories {
 			includeGroup "io.papermc"
 		}
 	}
-	maven { // For UhcCore NMS
-		name = "uhccore"
+	maven { // For upstream NMS
+		name = "upstream-nms"
 		url = "https://gitlab.com/api/v4/groups/uhccore/-/packages/maven"
 		content {
 			includeGroup "net.zerodind"
@@ -143,9 +143,9 @@ tasks.named("shadowJar") {
 		duplicatesStrategy = DuplicatesStrategy.INCLUDE
 	}
 
-	relocate "io.papermc.lib", "com.gmail.val59000mc.paperlib"
-	relocate "net.wesjd.anvilgui", "com.gmail.val59000mc.anvilgui"
-	relocate "com.pieterdebot.biomemapping", "com.gmail.val59000mc.biomemapping"
+	relocate "io.papermc.lib", "com.laynermc.layuhc.paperlib"
+	relocate "net.wesjd.anvilgui", "com.laynermc.layuhc.anvilgui"
+	relocate "com.pieterdebot.biomemapping", "com.laynermc.layuhc.biomemapping"
 }
 
 tasks.named("assemble") {

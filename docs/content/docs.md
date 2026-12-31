@@ -1,13 +1,13 @@
 ---
 title: Documentation
-description: Documentation for UhcCore
+description: Documentation for LayUHC
 hide:
   - navigation
 ---
 
-# UhcCore Documentation
+# LayUHC Documentation
 
-This will be the home for the UhcCore documentation, once it has been written.
+This will be the home for the LayUHC documentation, once it has been written.
 
 !!! tip
 

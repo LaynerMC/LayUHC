@@ -4,23 +4,23 @@ hide:
   - navigation
 ---
 
-# UhcCore
+# LayUHC
 
-UhcCore is a Spigot/Paper-compatible Minecraft server plugin which automates
+LayUHC is a Spigot/Paper-compatible Minecraft server plugin which automates
 games of the classic UHC gamemode, and adds numerous configuration options as
 well as [scenarios][scenarios] to bring endless replayability to the gamemode.
 
-You can read more about the project in the [README][readme] file, or visit the
-[UhcCore page on Spigot][spigot-page] to download the plugin. UhcCore is free
-and open-source software (see
+You can read more about the project in the [README][readme] file. The source
+code is available in this GitHub repository. The Spigot link is for the
+original UhcCore project. LayUHC is free and open-source software (see
 ["Is this plugin free? Will it stay that way?"][is-it-free]), and the
 source code is available at [the GitLab repository][repo].
 
-[scenarios]: #what-is-a-uhccore-scenario
-[readme]: https://gitlab.com/uhccore/uhccore/-/blob/main/README.md
+[scenarios]: #what-is-a-layuhc-scenario
+[readme]: https://github.com/LaynerMC/LayUHC#readme
 [spigot-page]: https://www.spigotmc.org/resources/uhccore.102507/
 [is-it-free]: faq#is-this-plugin-free-will-it-stay-that-way
-[repo]: https://gitlab.com/uhccore/uhccore
+[repo]: https://github.com/LaynerMC/LayUHC
 
 ## What is UHC?
 
@@ -33,11 +33,11 @@ not to take unnecessary damage! The original gamemode was
 
 [uhc-origins]: https://www.reddit.com/r/mindcrack/comments/syqitq/the_origins_of_the_uhc_mod_10_years_ago/
 
-## What is a UhcCore scenario?
+## What is a LayUHC scenario?
 
-A scenario in UhcCore is set of custom rules and game mechanics that can be
+A scenario in LayUHC is set of custom rules and game mechanics that can be
 activated either manually by the server owner, or by letting the players vote
-before each game starts. UhcCore currently includes over 40 different
+before each game starts. LayUHC currently includes over 40 different
 scenarios, such as:
 
 - Nether start

@@ -1,10 +1,9 @@
 docs_dir: content
-repo_url: https://gitlab.com/uhccore/uhccore
-edit_uri: blob/main/docs/content/
+repo_url: https://github.com/LaynerMC/LayUHC
+edit_uri: edit/main/docs/content/
 
-site_name: UhcCore
+site_name: LayUHC
 site_description: Minecraft server plugin which automates games of the classic UHC gamemode, with endless customization options!
-site_url: https://uhccore.zerodind.net/
 copyright: Copyright &copy; 2022-2025 Odin Dahlström and others
 
 markdown_extensions:
@@ -25,8 +24,8 @@ markdown_extensions:
 
 theme:
   name: material
-  logo: assets/uhccore-logo.svg
-  favicon: assets/uhccore-logo.svg
+  logo: assets/layuhc-logo.svg
+  favicon: assets/layuhc-logo.svg
   features:
     - navigation.instant
     - navigation.tabs
@@ -56,7 +55,7 @@ extra:
   social:
     - icon: fontawesome/brands/discord
       link: https://discord.gg/fDCaKMX
-      name: UhcCore Discord server
+      name: Original UhcCore Discord server
     - icon: fontawesome/brands/gitlab
       link: https://gitlab.com/uhccore
-      name: UhcCore GitLab group
+      name: Original UhcCore GitLab group
